@@ -1,0 +1,2 @@
+Data Science / Data Engineering / Data Analytics resume version
+Focus: SQL, Python, pandas, ETL, data pipelines, dashboards, analytics, warehousing concepts, data cleaning, reporting, and business metric analysis.

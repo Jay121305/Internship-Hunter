@@ -1,0 +1,2 @@
+AI/ML resume version
+Focus: machine learning, LLM applications, embeddings, evaluation, Python, PyTorch, scikit-learn, RAG prototypes, data preprocessing, model deployment basics.

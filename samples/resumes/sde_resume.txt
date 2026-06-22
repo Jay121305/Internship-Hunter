@@ -1,0 +1,2 @@
+SDE resume version
+Focus: Python, Java, backend APIs, data structures, REST services, React basics, SQL, cloud fundamentals, production debugging, internship software engineering projects.

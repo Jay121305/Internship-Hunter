@@ -1,0 +1,17 @@
+llm:
+  provider: openai-compatible
+  base_url: https://api.example-provider.com/v1
+  api_key: ""
+  model: provider/model-name
+  completions_path: /chat/completions
+  timeout_seconds: 45
+  max_retries: 3
+  temperature: 0.2
+  rate_limit_seconds: 0
+  allow_fallback: true
+research:
+  cache_path: .cache/research_cache.json
+  fetch_web: true
+  max_retries: 2
+
+
